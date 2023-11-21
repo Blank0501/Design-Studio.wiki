@@ -1,1 +1,1 @@
-This page contains structural proposals for MGCI Design Studio
+[club structure](https://github.com/Blank0501/Design-Studio.wiki.git)This page contains structural proposals for MGCI Design Studio
