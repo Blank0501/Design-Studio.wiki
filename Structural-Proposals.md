@@ -1,0 +1,1 @@
+This page contains structural proposals for MGCI Design Studio
